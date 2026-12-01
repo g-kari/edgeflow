@@ -8,6 +8,6 @@
   },
   "dependencies": {
     "n8n-workflow": "2.49.0",
-    "@n8n/tournament": "1.16.0"
+    "@n8n/tournament": "2.3.0"
   }
 }
