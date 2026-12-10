@@ -4,6 +4,6 @@
   "type": "module",
   "dependencies": {
     "@n8n/tournament": "2.4.0",
-    "n8n-workflow": "3.4.0"
+    "n8n-workflow": "3.4.1"
   }
 }
