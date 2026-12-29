@@ -8,7 +8,7 @@
     "size": "wrangler deploy --dry-run --outdir=dist"
   },
   "dependencies": {
-    "@n8n/tournament": "2.5.1",
+    "@n8n/tournament": "2.6.0",
     "esprima-next": "6.0.3",
     "n8n-workflow": "3.7.0"
   }
